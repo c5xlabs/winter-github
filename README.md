@@ -1,6 +1,6 @@
 # ❄️ winter-github
 
-A [winter](https://github.com/paul-gross/winter) extension that adds GitHub issue management to a winter workspace: a precise, AI-native issue format, an `issue` skill that drafts and files an issue against the right repo, and a `refine` skill that updates an existing issue interactively or by processing inline comment requests.
+A [winter](https://github.com/c5xlabs/winter) extension that adds GitHub issue management to a winter workspace: a precise, AI-native issue format, an `issue` skill that drafts and files an issue against the right repo, and a `refine` skill that updates an existing issue interactively or by processing inline comment requests.
 
 📚 **Documentation:** <https://paul-gross.github.io/winter-docs/>
 
@@ -17,7 +17,7 @@ Add to the workspace's `.winter/config.toml`:
 ```toml
 [[standalone_repository]]
 name = "winter-github"
-url = "git@github.com:paul-gross/winter-github.git"
+url = "git@github.com:c5xlabs/winter-github.git"
 ```
 
 Then run `winter ws init`. The skill becomes available as `/wg-issue` (the `wg` prefix is set by `prefix = "wg"` in `winter-ext.toml` and is workspace-configurable).
