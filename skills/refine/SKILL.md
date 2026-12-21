@@ -13,9 +13,9 @@ Read `winter-github:/context/issue-format.md` for the format spec, `winter-githu
 Parse `$ARGUMENTS` as an issue number, issue URL, or issue number followed by `--comments`. Examples:
 
 - `42` — issue number; run in interactive mode (Mode 1)
-- `https://github.com/paul-gross/winter-github/issues/42` — issue URL; run in interactive mode (Mode 1)
+- `https://github.com/c5xlabs/winter-github/issues/42` — issue URL; run in interactive mode (Mode 1)
 - `42 --comments` — issue number with comment-processing flag; run in comment-processing mode (Mode 2)
-- `https://github.com/paul-gross/winter-github/issues/42 --comments` — URL with flag; Mode 2
+- `https://github.com/c5xlabs/winter-github/issues/42 --comments` — URL with flag; Mode 2
 
 **Mode detection:** `--comments` (anywhere in `$ARGUMENTS`) selects Mode 2. Without it, default to Mode 1.
 
