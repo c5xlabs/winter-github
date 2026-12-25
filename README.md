@@ -2,7 +2,7 @@
 
 GitHub issue tooling for a [Winter](https://github.com/c5xlabs/winter) workspace: skills that file and refine issues in a format an agent can pick up cold and build from.
 
-📚 **Documentation:** <https://paul-gross.github.io/winter-docs/ecosystem/winter-github/>
+📚 **Documentation:** <https://winter.c5xlabs.com/docs/ecosystem/winter-github/>
 
 ## ✨ Features
 
